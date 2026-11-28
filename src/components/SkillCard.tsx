@@ -8,7 +8,7 @@ const SkillCard: React.FC<SkillCardProps> = ({ icon, text }) => {
     <div
       className="
         max-w-[186px] max-h-[186px] flex flex-col p-6 gap-8 justify-center items-center
-        border-2 rounded-md bg-black border-white aspect-square
+        border-2 rounded-md bg-zinc-900 border-white aspect-square
         invert-0 hover:invert
         transform-gpu scale-100 hover:scale-[1.08]
         shadow-sm hover:shadow-2xl

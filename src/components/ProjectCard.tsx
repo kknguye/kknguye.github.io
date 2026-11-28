@@ -19,7 +19,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
     /* Container */
     <div 
       className="
-        group w-[1168px] min-h-[200px] flex flex-col gap-7 py-7 px-6
+        group w-[1168px] min-h-[200px] flex flex-col gap-7 py-7 px-6 bg-zinc-900
         border-2 rounded-lg border-zinc-500
         hover:bg-zinc-100 transition-colors duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]
       "
@@ -32,11 +32,11 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
                 </a>
                 <p className="text-2xl font-semibold transition-colors duration-300 group-hover:text-black">{title}</p>
             </div>
-            <p className="ml-auto self-center text-zinc-500">{stack}</p>
+            <p className="ml-auto self-center text-zinc-400">{stack}</p>
         </div>
 
         {/* Description */}
-        <p className="text-zinc-500">
+        <p className="text-zinc-400">
           {description}
           {demo && (
             <>
