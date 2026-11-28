@@ -32,11 +32,11 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
                 </a>
                 <p className="text-2xl font-semibold transition-colors duration-300 group-hover:text-black">{title}</p>
             </div>
-            <p className="ml-auto self-center text-zinc-400">{stack}</p>
+            <p className="ml-auto self-center text-zinc-400 transition-colors duration-300 group-hover:text-zinc-500">{stack}</p>
         </div>
 
         {/* Description */}
-        <p className="text-zinc-400">
+        <p className="text-zinc-400 transition-colors duration-300 group-hover:text-zinc-500">
           {description}
           {demo && (
             <>

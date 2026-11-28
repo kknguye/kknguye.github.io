@@ -33,11 +33,11 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({
                 </a>
                 <p className="text-2xl font-semibold transition-colors duration-300 group-hover:text-white">{title}</p>
             </div>
-            <p className="ml-auto self-center text-zinc-400">{dateRange}</p>
+            <p className="ml-auto self-center text-zinc-500 transition-colors duration-300 group-hover:text-zinc-400">{dateRange}</p>
         </div>
 
         {/* Description */}
-        <p className="text-zinc-400">{description}</p>
+        <p className="text-zinc-500 transition-colors duration-300 group-hover:text-zinc-400">{description}</p>
     </div>
   )
 }
