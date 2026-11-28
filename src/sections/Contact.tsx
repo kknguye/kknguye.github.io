@@ -22,7 +22,7 @@ const Contact = () => {
             {/* Name */}
             <div>
               <p className="text-2xl font-semibold">Kenny Nguyen</p>
-              <p className="text-zinc-500">Computer Science @ Clemson University</p>
+              <p className="text-zinc-500">B.S. in Computer Science, Clemson University (2025)</p>
             </div>
 
             {/* Contact Info */}
