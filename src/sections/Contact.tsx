@@ -1,5 +1,5 @@
 import VariableWeightText from "../components/VariableWeightText";
-import MyPhoto from "../assets/my-photo.jpg";
+import MyPhoto from "../assets/my-photo.png";
 
 const contactInfo = [
   { icon: 'bx bx-envelope', title: 'kennyknguyenn@gmail.com', href: "mailto:kennyknguyenn@gmail.com" },
@@ -16,7 +16,7 @@ const Contact = () => {
         {/* Container */}
         <div className="flex flex-row items-start gap-8">
           {/* Photo */}
-          <img className="h-[216px] w-[216px] border-1 border-zinc-500 rounded-lg shadow-md" src={MyPhoto} />
+          <img className="h-[216px] w-[216px] object-cover object-[50%_20%] border-1 border-zinc-500 rounded-lg shadow-md" src={MyPhoto} />
 
           <div className="flex flex-col gap-6">
             {/* Name */}
