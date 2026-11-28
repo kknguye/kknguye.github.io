@@ -3,11 +3,11 @@ import ManIcon from "../assets/icn-man.svg";
 
 const Hero = () => {
   return (
-    <section id="about" className="w-[1440px] h-[716px] p-[60px_80px] flex justify-center items-center scroll-mt-24">
+    <section id="about" className="w-[1440px] h-[900px] p-[60px_80px] flex justify-center items-center scroll-mt-24">
       {/* Container */}
       <div className="w-[1280px] h-[596px] px-8 py-0 flex items-center">
         {/* Banner Frame */}
-        <div className="w-[600px] h-[376px] py-5 px-0 gap-12 flex flex-col">
+        <div className="w-[600px] h-[376px] py-0 px-0 gap-12 flex flex-col">
           {/* Intro Frame */}
           <div className="flex flex-col gap-8 text-5xl">
             {/* Inner Frame 1 */}

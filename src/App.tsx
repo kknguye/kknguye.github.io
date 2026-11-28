@@ -4,6 +4,7 @@ import Skills from "./sections/Skills";
 import Hero from "./sections/Hero";
 import Contact from "./sections/Contact";
 import Experience from "./sections/Experience";
+import Projects from "./sections/Projects";
 
 const App = () => {
   return (
@@ -12,6 +13,7 @@ const App = () => {
       <Hero />
       <Skills />
       <Experience />
+      <Projects />
       <Contact />
       <Footer />
     </>

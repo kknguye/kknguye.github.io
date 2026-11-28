@@ -1,6 +1,7 @@
 import ExperienceCard from "../components/ExperienceCard";
 import VariableWeightText from "../components/VariableWeightText";
-import AlarmDotComIcon from "../assets/icn-alarm-dot-com.png";
+import AlarmDotComIcon from "../assets/icn-alarm-dot-com-2.png";
+import AlarmDotComIconHover from "../assets/icn-alarm-dot-com.png";
 
 
 const Experience = () => {
@@ -9,14 +10,15 @@ const Experience = () => {
       id="experience"
       className="
         mx-0 w-full h-[728px] p-[60px_80px] !max-w-none
-        flex justify-center items-center bg-black scroll-mt-24
+        flex justify-center items-center scroll-mt-24
       "
     >
       <div className="w-[1280px] h-[632px] flex flex-col gap-8 items-center px-0 md:px-4 lg:px-8">
-        <span className="mb-6 text-white"><VariableWeightText regularText="My" extraBoldText="Experience" /></span>
+        <span className="mb-6"><VariableWeightText regularText="My" extraBoldText="Experience" /></span>
         
         <ExperienceCard
           icon={AlarmDotComIcon}
+          hoverIcon={AlarmDotComIconHover}
           title="Software Engineer Co-Op at Alarm.com"
           dateRange="Jan 2025 - May 2025"
           description="
@@ -29,6 +31,7 @@ const Experience = () => {
 
         <ExperienceCard
           icon={AlarmDotComIcon}
+          hoverIcon={AlarmDotComIconHover}
           title="Software Engineer Co-Op at Alarm.com"
           dateRange="May 2024 - Aug 2024"
           description="

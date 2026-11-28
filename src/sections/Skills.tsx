@@ -26,8 +26,8 @@ const skillsData = [
 
 const Skills = () => {
   return (
-    <section id="skills" className="w-[1440px] h-[660px] p-[60px_80px] flex justify-center items-center scroll-mt-24">
-      <div className="w-[1280px] h-[520px] flex flex-col gap-5 items-center px-0 md:px-4 lg:px-8">
+    <section id="skills" className="w-full h-[660px] p-[60px_80px] !max-w-none flex justify-center items-center scroll-mt-24 bg-black">
+      <div className="mx-0 w-[1280px] h-[520px] flex flex-col gap-5 items-center px-0 md:px-4 lg:px-8 text-white">
         <VariableWeightText regularText="My" extraBoldText="Skills" />
         <div className="py-5 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 grid-flow-row gap-y-8 gap-x-16">
           {

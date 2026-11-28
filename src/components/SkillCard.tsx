@@ -8,7 +8,7 @@ const SkillCard: React.FC<SkillCardProps> = ({ icon, text }) => {
     <div
       className="
         max-w-[186px] max-h-[186px] flex flex-col p-6 gap-8 justify-center items-center
-        border-2 rounded-md bg-white border-black aspect-square
+        border-2 rounded-md bg-black border-white aspect-square
         invert-0 hover:invert
         transform-gpu scale-100 hover:scale-[1.08]
         shadow-sm hover:shadow-2xl
@@ -17,8 +17,8 @@ const SkillCard: React.FC<SkillCardProps> = ({ icon, text }) => {
         motion-reduce:transform-none motion-reduce:transition-none
         "
       >
-      <img className="w-[56px] h-[56px]" src={icon} />
-      <p className="font-bold text-lg">{text}</p>
+      <img className="w-[56px] h-[56px] brightness-0 invert" src={icon} />
+      <p className="font-bold text-lg text-white">{text}</p>
     </div>
   )
 }

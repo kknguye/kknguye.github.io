@@ -8,6 +8,7 @@ const links = [
   { text: "About Me", href: "#about" },
   { text: "Skills", href: "#skills" },
   { text: "Experience", href: "#experience" },
+  { text: "Projects", href: "#projects" },
   { text: "Contact Me", href: "#contact" },
 ];
 
@@ -20,7 +21,7 @@ const handleNav = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
   
   const el = document.querySelector(href);
   if (!el) return;
-  const block = (href === "#skills" || href === "#experience") ? "center" : "start";
+  const block = (href === "#skills" || href === "#experience" || href === "#projects") ? "center" : "start";
   el.scrollIntoView({ block, inline: "nearest" });
 };
 
